@@ -1,0 +1,20 @@
+{
+  "name": "backenddeploy",
+  "version": "1.0.0",
+  "description": "to start backend deploy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node Index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "routes"
+  ],
+  "author": "Shubham Sharma",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
